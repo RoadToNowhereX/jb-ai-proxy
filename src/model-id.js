@@ -29,6 +29,8 @@ const ANTHROPIC_PROFILE_TO_NATIVE = {
   'anthropic-claude-fable-5-1': 'claude-fable-5-1',
   'anthropic-claude-opus-5-5': 'claude-opus-5-5',
   'anthropic-claude-sonnet-5-5': 'claude-sonnet-5-5',
+  'anthropic-claude-haiku-5-5': 'claude-haiku-5-5',
+  'anthropic-claude-fable-5-2': 'claude-fable-5-2',
 };
 
 // JB profile ID → native OpenAI model ID (chat.completions-compatible).
@@ -62,6 +64,9 @@ const OPENAI_PROFILE_TO_NATIVE = {
   'openai-gpt-6-luna': 'gpt-6-luna',
   'openai-gpt-6-sol': 'gpt-6-sol',
   'openai-gpt-6-1-sol': 'gpt-6.1-sol',
+  'openai-gpt-6-1-terra': 'gpt-6.1-terra',
+  'openai-gpt-6-2-sol': 'gpt-6.2-sol',
+  'openai-gpt-6-2-astra': 'gpt-6.2-astra',
 };
 
 // Codex variants — only reachable via /openai/v1/responses, rejected by
