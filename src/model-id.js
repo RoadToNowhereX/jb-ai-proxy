@@ -67,6 +67,7 @@ const OPENAI_PROFILE_TO_NATIVE = {
   'openai-gpt-6-1-terra': 'gpt-6.1-terra',
   'openai-gpt-6-2-sol': 'gpt-6.2-sol',
   'openai-gpt-6-2-astra': 'gpt-6.2-astra',
+  'openai-gpt-6-3-astra': 'gpt-6.3-astra',
 };
 
 // Codex variants — only reachable via /openai/v1/responses, rejected by
