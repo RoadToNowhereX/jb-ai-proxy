@@ -1,5 +1,17 @@
 # JB AI Proxy
 
+> [!WARNING]
+> **项目已停止维护（Deprecated / Archived）**
+>
+> 本仓库仅作历史存档保留，不再提供新功能、模型映射适配或问题修复，也不再处理新的 Issue 与 PR。
+>
+> **弃用原因：**
+> - 根据 JetBrains 官方通知，非商业 JetBrains IDE License 不再附带 AI Free tier（3 AI credits）的原定生效日期为 **2027-01-21**。
+> - **免费权益已提前终止**：截至 **2026-12-29**，实测通过非商业 License 开通的现有 AI Free 订阅已被 JetBrains 提前暂停，报错`Exception during request with code 477: Quota is blocked due to license suspension`，无法继续使用。本项目主要依赖的“非商业 IDE 免费额度池”场景已实际失效。
+> - JetBrains 官方推荐的替代方案（Junie Lite、在 Air 中接入第三方 Agent 订阅等）与本项目使用的 `/user/v5/llm/` 通用模型接口不属于同一体系，有兴趣可基于[jb-air-proxy](https://github.com/RoadToNowhereX/jb-air-proxy)进行进一步改造。
+>
+> **关于其他 License：** 本项目的协议转换代码本身不限制 License 类型。如果你持有其他仍有效的 JetBrains AI 授权（例如付费 AI 套餐），可自行尝试填入对应的 `license_id` 使用，但不保证其兼容性，亦不提供维护支持。使用时请自行遵守 JetBrains 的服务条款。
+
 JetBrains AI 反向代理，将 JetBrains AI API 转换为 OpenAI、Anthropic、OpenAI Responses 兼容格式。
 
 底层路由到 JB 两类端点（公共前缀 `/user/v5/llm/`）：
